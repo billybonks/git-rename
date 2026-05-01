@@ -1,5 +1,5 @@
 module Calculators
-  class BestCalculator
+  class Calculator
     def add(a, b)
       a + b
     end

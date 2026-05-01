@@ -1,8 +1,8 @@
-require_relative 'lib/calculators/bestcalculator'
+require_relative 'lib/calculators/calculator'
 
 class CalculationRunner
   def initialize
-    @calculator = Calculators::BestCalculator.new
+    @calculator = Calculators::Calculator.new
   end
 
   def run
