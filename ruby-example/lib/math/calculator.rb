@@ -1,4 +1,4 @@
-module Calculators
+module Math
   class Calculator
     def add(a, b)
       a + b
