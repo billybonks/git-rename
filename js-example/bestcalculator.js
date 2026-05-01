@@ -1,4 +1,4 @@
-class Calculator {
+class BestCalculator {
   add(a, b) {
     return a + b;
   }
@@ -20,4 +20,4 @@ class Calculator {
   }
 }
 
-module.exports = Calculator;
+module.exports = BestCalculator;

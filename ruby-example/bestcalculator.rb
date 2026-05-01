@@ -1,4 +1,4 @@
-class Calculator
+class BestCalculator
   def add(a, b)
     a + b
   end

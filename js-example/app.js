@@ -1,8 +1,8 @@
-const Calculator = require('./calculator');
+const BestCalculator = require('./bestcalculator');
 
 class CalculationRunner {
   constructor() {
-    this.calculator = new Calculator();
+    this.calculator = new BestCalculator();
   }
 
   run() {
